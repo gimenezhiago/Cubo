@@ -22,7 +22,7 @@ BINARIO_VNS="./TesteCuboVNS"
 BINARIO_VNSPAR="./TesteCuboVNSParalelo"
 
 CSV="resultados.csv"
-THREADS=(4 8 16 32)
+THREADS=(2 4 8)
 
 # Verifica que os binários existem
 for bin in "$BINARIO_SEQ" "$BINARIO_PAR" "$BINARIO_VNS" "$BINARIO_VNSPAR"; do
@@ -42,7 +42,7 @@ echo "Algoritmo,Threads,Mov,Repeticao,Tempo_s,Fitness,Resolvido,Geracao" > "$CSV
 
 echo "============================================================"
 echo "Iniciando experimentos: MOV=1..20, N=${N_REP} repetições"
-echo "Algoritmos: Sequencial, Paralelo(4/8/16/32T), VNS, VNSParalelo(4/8/16/32T)"
+echo "Algoritmos: Sequencial, Paralelo(2/4/8T), VNS, VNSParalelo(2/4/8T)"
 echo "Resultados em: $CSV"
 echo "============================================================"
 
